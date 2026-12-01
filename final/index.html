@@ -235,6 +235,12 @@ footer{font-size:.8rem;color:var(--muted)}
     <p class="muted small" style="margin-bottom:12px"><span class="ko">약국 방문 동선과 집에서 쓴 사용 전후 비교를 섞어 주세요. 메라블 제품은 영상 시작 4초 안에 등장해야 합니다. 순서는 자유롭게 바꿔도 됩니다. 캡처는 실제 메라블 릴스에서 가져온 예시입니다.</span><span class="zh">請混合藥局造訪動線與在家使用的前後對比。melable 產品必須在影片開頭 4 秒內出現。順序可以自由調整。截圖為實際 melable Reels 的範例。</span></p>
     <div class="scenes" id="scenes"></div>
     <p class="muted small" style="margin-top:10px"><span class="ko">커버(썸네일): 약국 외관 또는 메라블 매대 + 제품을 든 인물. 「韓國藥局」 키워드를 크게.</span><span class="zh">封面（縮圖）：藥局外觀或 melable 陳列架 ＋ 手拿產品的人物。「韓國藥局」關鍵字放大。</span></p>
+    <h3 style="margin:18px 0 6px"><span class="ko">① 매대 소스 · 2차 활용 가능 (메라블 촬영본)</span><span class="zh">① 陳列架素材・可二次使用（melable 拍攝）</span></h3>
+    <p class="muted small" style="margin-bottom:12px"><span class="ko">메라블이 레디영약국 매장에서 직접 촬영한 영상입니다 (2026년 6·9월). 현장에서 매대 컷이 원하는 구도로 나오지 않았다면 이 소스를 영상에 넣어 편집해도 됩니다. 화면은 미리보기용으로 압축·음소거한 버전이며, 고화질 원본은 Seoul Link에 요청하시면 따로 보내드립니다. 12/11 출시되는 루비알엔 기획세트 진열 소스는 출시 후 추가 예정입니다.</span><span class="zh">以下是 melable 在 READY YOUNG 藥局門市親自拍攝的影片（2026 年 6・9 月）。如果現場的陳列架畫面不理想，可以將這些素材剪進影片中使用。頁面上為壓縮・靜音的預覽版本，高畫質原始檔請向 Seoul Link 索取，我們會另外提供。12/11 上市的 RubyRN 企劃組陳列素材將於上市後補上。</span></p>
+    <div class="videos" id="vmd-brand"></div>
+    <h3 style="margin:22px 0 6px"><span class="ko">② 구도 참고용 (이전 캠페인 릴스)</span><span class="zh">② 構圖參考（過去活動 Reels）</span></h3>
+    <p class="muted small" style="margin-bottom:12px"><span class="ko">이전 메라블 캠페인 릴스에서 레디영약국 매대 장면만 3~6초로 잘라 둔 것입니다. 매대 POP와 제품명이 함께 보이게, 손으로 가리키거나 제품을 집어 드는 동작을 넣으면 좋습니다. <b>다른 크리에이터의 영상이므로 본인 영상에 그대로 넣지 말고, 같은 구도로 직접 촬영하는 예시로만 참고해 주세요</b> (소리 없음).</span><span class="zh">以下是從過去 melable 活動 Reels 中剪下的 READY YOUNG 藥局陳列架畫面（3～6 秒）。請讓陳列架 POP 與產品名稱同時入鏡，可加入用手指向或拿起產品的動作。<b>這些是其他創作者的影片，請勿直接放進自己的影片，僅作為以相同構圖親自拍攝的範例參考</b>（無聲）。</span></p>
+    <div class="videos" id="vmd"></div>
   </section>
 
   <section>
@@ -438,6 +444,29 @@ const VIDEOS = [
   {f:"lovely.hrm", who:"@lovely.hrm", line:"ruby", label:"루비알엔", stat:"좋아요 211 · 댓글 31", url:"https://www.instagram.com/lovely.hrm/reel/DgMfpb0hrif/", note:"클렌저 세안 톤업 → 핑크 제형 → 전후 비교",
    zh:{who:"@lovely.hrm", label:"RubyRN", stat:"按讚 211・留言 31", note:"潔顏露洗臉提亮 → 粉色質地 → 前後對比"}}
 ];
+const VMD_BRAND = [
+  {f:"b_p_best", line:"pore", src:"P1", note:"강남점 · 「最近熱銷 No.1 單寧酸毛孔深淨潔面乳」 POP", znote:"江南店・「最近熱銷 No.1 單寧酸毛孔深淨潔面乳」POP"},
+  {f:"b_p_point", line:"pore", src:"P2", note:"강남점 · 포어시그널 라인을 손으로 가리키기", znote:"江南店・用手指向 PORE SIGNAL 系列"},
+  {f:"b_p_amp", line:"pore", src:"P3", note:"강남점 · 매대 앞에서 앰플 들기", znote:"江南店・在陳列架前拿起精華"},
+  {f:"b_p_cream", line:"pore", src:"P4", note:"강남점 · 매대 앞에서 크림 들기", znote:"江南店・在陳列架前拿起面霜"},
+  {f:"b_p_zoom", line:"pore", src:"P5", note:"강남점 · 매대 전경 → 줌인", znote:"江南店・陳列架全景 → 拉近"},
+  {f:"b_p_md", line:"pore", src:"P6", note:"명동점 · 매대에서 앰플 집기", znote:"明洞店・從陳列架拿取精華"},
+  {f:"b_r_zoom", line:"ruby", src:"R1", note:"강남점 · 루비알엔 매대 전경 → 줌인", znote:"江南店・RubyRN 陳列架全景 → 拉近"},
+  {f:"b_r_point", line:"ruby", src:"R2", note:"강남점 · 루비알엔 라인을 손으로 가리키기", znote:"江南店・用手指向 RubyRN 系列"},
+  {f:"b_r_cl", line:"ruby", src:"R3", note:"성수점 · 매대 앞에서 클렌저 들기", znote:"聖水店・在陳列架前拿起潔顏露"},
+  {f:"b_r_cream", line:"ruby", src:"R4", note:"성수점 · 매대 앞에서 크림 들기", znote:"聖水店・在陳列架前拿起淡斑霜"},
+  {f:"b_r_out", line:"ruby", src:"R5", note:"명동점 · 레디영약국 간판 앞에서 크림 들기", znote:"明洞店・在 READY YOUNG 藥局招牌前拿起淡斑霜"}
+];
+const VMD = [
+  {f:"nianlin_a", line:"pore", who:"@nianlin (대만)", zwho:"@nianlin（台灣）", note:"포어시그널 매대 POP 근접 — 제품명·「24시간」 문구가 보이게", znote:"PORE SIGNAL 陳列架 POP 近拍——產品名稱與「24 小時」文字入鏡"},
+  {f:"nianlin_b", line:"pore", who:"@nianlin (대만)", zwho:"@nianlin（台灣）", note:"매대 앞에서 손으로 제품을 가리키며 소개", znote:"在陳列架前用手指著產品介紹"},
+  {f:"fffwong", line:"pore", who:"@fffwong (홍콩)", zwho:"@fffwong（香港）", note:"매대 앞에서 크림을 들고 소개 → POP 근접", znote:"在陳列架前拿著面霜介紹 → POP 近拍"},
+  {f:"yuny1117", line:"pore", who:"@yuny1117 (대만)", zwho:"@yuny1117（台灣）", note:"매대 앞에서 3종 패키지를 한 손에 들고 보여주기", znote:"在陳列架前單手拿著 3 款包裝展示"},
+  {f:"kk_doris525", line:"ruby", who:"@kk_doris525 (대만)", zwho:"@kk_doris525（台灣）", note:"매장 안 → 루비알엔 매대 POP 「99% 고순도 루비 PDRN」 근접", znote:"店內 → RubyRN 陳列架 POP「99% 高純度 Ruby PDRN」近拍"},
+  {f:"doris_a", line:"ruby", who:"@doris__yh131 (대만)", zwho:"@doris__yh131（台灣）", note:"루비알엔 매대 POP + 판매 실적 자막", znote:"RubyRN 陳列架 POP ＋ 銷售成績字幕"},
+  {f:"doris_b", line:"ruby", who:"@doris__yh131 (대만)", zwho:"@doris__yh131（台灣）", note:"엔딩: 매대 컷 + 「在藥局看到它們」 구매처 안내", znote:"結尾：陳列架畫面 ＋「在藥局看到它們」購買地點介紹"},
+  {f:"hanhsu", line:"ruby", who:"@hanhsu.0710 (대만)", zwho:"@hanhsu.0710（台灣）", note:"매대 앞에서 앰플·크림을 집어 들고 소개", znote:"在陳列架前拿起安瓶・面霜介紹"}
+];
 const MEDIA = "./";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const todo = s => esc(s).replace(/\[([^\]]+)\]/g,'<span class="todo">[$1]</span>');
@@ -490,6 +519,19 @@ function render(key, lang){
       <div class="body"><span class="tag">${esc(t)}</span><p><b>${needLabel}</b> · ${esc(need)}</p><p class="muted small">${esc(tip)}</p></div>
     </article>`;
   }).join("");
+  document.getElementById("vmd-brand").innerHTML = VMD_BRAND.filter(v => v.line === key).map(v => `
+    <div class="vcard">
+      <video controls muted loop preload="none" playsinline poster="${MEDIA}img/vmd_${v.f}.jpg" src="${MEDIA}video/vmd_${v.f}.mp4"></video>
+      <span class="line ${v.line==='pore'?'fore':'ruby'}">${zh ? '可二次使用' : '2차 활용 가능'} · ${v.src}</span>
+      <span class="small">${esc(zh ? v.znote : v.note)}</span>
+    </div>`).join("");
+  document.getElementById("vmd").innerHTML = VMD.filter(v => v.line === key).map(v => `
+    <div class="vcard">
+      <video controls muted loop preload="none" playsinline poster="${MEDIA}img/vmd_${v.f}.jpg" src="${MEDIA}video/vmd_${v.f}.mp4"></video>
+      <span class="line ${v.line==='pore'?'fore':'ruby'}">${zh ? '僅供構圖參考' : '구도 참고용'}</span>
+      <span class="who">${esc(zh ? v.zwho : v.who)}</span>
+      <span class="small">${esc(zh ? v.znote : v.note)}</span>
+    </div>`).join("");
   document.getElementById("brand").textContent = zh ? Z.brand : K.brand;
   document.getElementById("prod-rows").innerHTML = (zh ? Z.rows : K.rows).map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("");
   document.getElementById("order").textContent = zh ? Z.order : K.order;
